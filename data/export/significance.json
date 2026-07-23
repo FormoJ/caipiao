@@ -1,0 +1,251 @@
+{
+  "methodology": {
+    "name": "Walk-forward backtest + Binomial test",
+    "description": "对每个模型：每期只用此期之前的历史训练/拟合，单期单模型出 1 注预测；开奖后记录命中个数。汇总 N 期后，对号码命中事件做二项检验 (H0: 模型 ≡ 随机抽号)，并给出 Wilson 95% 置信区间。",
+    "theoretical_front": 0.142857,
+    "theoretical_back": 0.166667,
+    "significance_level": 0.05
+  },
+  "models": [
+    {
+      "model": "bayesian",
+      "issues": 2865,
+      "tickets": 2865,
+      "front": {
+        "hits": 2018,
+        "slots": 14325,
+        "observed": 0.140873,
+        "theoretical": 0.142857,
+        "ci95": [
+          0.135272,
+          0.146666
+        ],
+        "p_value": 0.497276,
+        "significant": false
+      },
+      "back": {
+        "hits": 953,
+        "slots": 5730,
+        "observed": 0.166318,
+        "theoretical": 0.166667,
+        "ci95": [
+          0.1569,
+          0.176182
+        ],
+        "p_value": 0.943481,
+        "significant": false
+      },
+      "verdict": "与随机基线在 α=0.05 下不可区分 (前区 p=0.497, 后区 p=0.943)"
+    },
+    {
+      "model": "ensemble",
+      "issues": 2865,
+      "tickets": 2865,
+      "front": {
+        "hits": 1977,
+        "slots": 14325,
+        "observed": 0.13801,
+        "theoretical": 0.142857,
+        "ci95": [
+          0.132459,
+          0.143756
+        ],
+        "p_value": 0.097372,
+        "significant": false
+      },
+      "back": {
+        "hits": 981,
+        "slots": 5730,
+        "observed": 0.171204,
+        "theoretical": 0.166667,
+        "ci95": [
+          0.161672,
+          0.181177
+        ],
+        "p_value": 0.356715,
+        "significant": false
+      },
+      "verdict": "与随机基线在 α=0.05 下不可区分 (前区 p=0.0974, 后区 p=0.357)"
+    },
+    {
+      "model": "frequency",
+      "issues": 2865,
+      "tickets": 2865,
+      "front": {
+        "hits": 2055,
+        "slots": 14325,
+        "observed": 0.143455,
+        "theoretical": 0.142857,
+        "ci95": [
+          0.137811,
+          0.149291
+        ],
+        "p_value": 0.837839,
+        "significant": false
+      },
+      "back": {
+        "hits": 943,
+        "slots": 5730,
+        "observed": 0.164572,
+        "theoretical": 0.166667,
+        "ci95": [
+          0.155197,
+          0.174397
+        ],
+        "p_value": 0.670565,
+        "significant": false
+      },
+      "verdict": "与随机基线在 α=0.05 下不可区分 (前区 p=0.838, 后区 p=0.671)"
+    },
+    {
+      "model": "genetic",
+      "issues": 2865,
+      "tickets": 2865,
+      "front": {
+        "hits": 2198,
+        "slots": 14325,
+        "observed": 0.153438,
+        "theoretical": 0.142857,
+        "ci95": [
+          0.147629,
+          0.159433
+        ],
+        "p_value": 0.000296,
+        "significant": true
+      },
+      "back": {
+        "hits": 984,
+        "slots": 5730,
+        "observed": 0.171728,
+        "theoretical": 0.166667,
+        "ci95": [
+          0.162183,
+          0.181712
+        ],
+        "p_value": 0.303957,
+        "significant": false
+      },
+      "verdict": "显著偏离随机：前区高于随机基线 (p=0.000296)"
+    },
+    {
+      "model": "markov",
+      "issues": 2865,
+      "tickets": 2865,
+      "front": {
+        "hits": 2020,
+        "slots": 14325,
+        "observed": 0.141012,
+        "theoretical": 0.142857,
+        "ci95": [
+          0.135409,
+          0.146808
+        ],
+        "p_value": 0.528022,
+        "significant": false
+      },
+      "back": {
+        "hits": 920,
+        "slots": 5730,
+        "observed": 0.160558,
+        "theoretical": 0.166667,
+        "ci95": [
+          0.151281,
+          0.170291
+        ],
+        "p_value": 0.214727,
+        "significant": false
+      },
+      "verdict": "与随机基线在 α=0.05 下不可区分 (前区 p=0.528, 后区 p=0.215)"
+    },
+    {
+      "model": "random",
+      "issues": 2865,
+      "tickets": 2865,
+      "front": {
+        "hits": 2020,
+        "slots": 14325,
+        "observed": 0.141012,
+        "theoretical": 0.142857,
+        "ci95": [
+          0.135409,
+          0.146808
+        ],
+        "p_value": 0.528022,
+        "significant": false
+      },
+      "back": {
+        "hits": 1001,
+        "slots": 5730,
+        "observed": 0.174695,
+        "theoretical": 0.166667,
+        "ci95": [
+          0.165082,
+          0.184743
+        ],
+        "p_value": 0.102975,
+        "significant": false
+      },
+      "verdict": "与随机基线在 α=0.05 下不可区分 (前区 p=0.528, 后区 p=0.103)"
+    },
+    {
+      "model": "transformer",
+      "issues": 1,
+      "tickets": 1,
+      "front": {
+        "hits": 0,
+        "slots": 5,
+        "observed": 0.0,
+        "theoretical": 0.142857,
+        "ci95": [
+          0.0,
+          0.434482
+        ],
+        "p_value": 1.0,
+        "significant": false
+      },
+      "back": {
+        "hits": 1,
+        "slots": 2,
+        "observed": 0.5,
+        "theoretical": 0.166667,
+        "ci95": [
+          0.094531,
+          0.905469
+        ],
+        "p_value": 0.305556,
+        "significant": false
+      },
+      "verdict": "样本不足（仅 1 期），无法做统计判决；需要 ≥30 期回测才能给出置信区间较窄的结论。"
+    },
+    {
+      "model": "xgboost",
+      "issues": 2865,
+      "tickets": 2865,
+      "front": {
+        "hits": 2037,
+        "slots": 14325,
+        "observed": 0.142199,
+        "theoretical": 0.142857,
+        "ci95": [
+          0.136576,
+          0.148014
+        ],
+        "p_value": 0.821883,
+        "significant": false
+      },
+      "back": {
+        "hits": 946,
+        "slots": 5730,
+        "observed": 0.165096,
+        "theoretical": 0.166667,
+        "ci95": [
+          0.155708,
+          0.174933
+        ],
+        "p_value": 0.749704,
+        "significant": false
+      },
+      "verdict": "与随机基线在 α=0.05 下不可区分 (前区 p=0.822, 后区 p=0.75)"
+    }
+  ]
+}

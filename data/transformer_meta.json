@@ -1,0 +1,40 @@
+{
+  "model_version": 2,
+  "model_signature": "57446cc19dde1adf",
+  "model_config": {
+    "version": 2,
+    "feature_version": 2,
+    "window": 16,
+    "input_dim": 68,
+    "target_dim": 47,
+    "d_model": 32,
+    "nhead": 4,
+    "nlayers": 2,
+    "ff_dim": 64,
+    "dropout": 0.1,
+    "loss_version": 2,
+    "amount_scaling": "log1p_1e9_clip1.25",
+    "split": [
+      0.7,
+      0.15,
+      0.15
+    ]
+  },
+  "last_trained_issue": "26082",
+  "history_size": 2900,
+  "history_fingerprint": "31883149a24fa7f8721b",
+  "updates": 1,
+  "mode": "full",
+  "trained_at": "2026-07-22T15:25:01.509362+00:00",
+  "best_epoch": 6,
+  "train_samples": 2018,
+  "validation_samples": 433,
+  "test_samples": 433,
+  "last_loss": 1.8438473551349401,
+  "val_loss": 1.8503873832781925,
+  "val_front_hits": 0.7136258660508084,
+  "val_back_hits": 0.3533487297921478,
+  "test_loss": 1.8522675422818227,
+  "test_front_hits": 0.674364896073903,
+  "test_back_hits": 0.3695150115473441
+}

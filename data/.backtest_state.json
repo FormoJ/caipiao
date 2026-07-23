@@ -1,0 +1,13 @@
+{
+  "done": true,
+  "stopped_early": false,
+  "processed": 1,
+  "total": 1,
+  "skipped_draws_this_run": 0,
+  "last_issue": "26082",
+  "start_idx": 2899,
+  "models": [
+    "transformer"
+  ],
+  "elapsed_seconds": 20.9
+}
